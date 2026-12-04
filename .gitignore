@@ -1,0 +1,25 @@
+# Données et modèles (trop lourds pour Git)
+data/raw/*
+data/processed/*
+models/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Système
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
