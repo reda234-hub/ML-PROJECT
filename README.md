@@ -47,7 +47,19 @@ pip install -r requirements.txt
 - Graine aléatoire commune : `random_state = 42`.
 
 ## Décisions de prétraitement
-_À compléter au fur et à mesure._
+- `TotalCharges` : 11 valeurs vides (clients avec `tenure = 0`) remplacées par 0.
+- `customerID` supprimé, `Churn` converti en 0/1, « No internet service » et « No phone service » remplacés par « No ».
+- Aucun outlier selon la méthode IQR : aucune ligne supprimée.
+- Encodage one-hot avec `drop_first=True` ; séparation 80/20 stratifiée, `random_state = 42`.
+- `StandardScaler` appris sur le train uniquement.
+- 15 variables gardées sur 23 (corrélation, VIF, LASSO). Sélection forward/backward et création de variables testées, sans gain.
+- Déséquilibre : `class_weight="balanced"` ou SMOTE **dans un pipeline**. Ne pas faire de validation croisée sur `X_train_smote.csv`.
+
+## Ordre d'exécution
+1. `A_data_linear/` : `01_eda`, `02_cleaning`, `03_features` (crée les fichiers de `data/processed/`), `04_linear_knn_nb`
+2. `B_runs/01_boosting_gridsearch` avec `SAMPLE_FRAC = 1.0` (crée `reports/best_params_boosting.json`)
+3. `A_data_linear/05_voting` (utilise ces réglages)
+4. `C_eval_trees_clustering/` : `03` à `06` (la comparaison finale lit tous les `reports/results_*.csv`)
 
 ## Lien vers les modèles entraînés
 _Lien Google Drive à ajouter._
