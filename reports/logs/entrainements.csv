@@ -1,0 +1,16 @@
+notebook,etape,debut,duree_s,statut
+notebooks/A_data_linear/04_linear_knn_nb.ipynb,notebook complet,2026-12-27T19:26:24,27.0,OK
+notebooks/A_data_linear/05_voting.ipynb,notebook complet,2026-12-27T19:26:24,50.7,OK
+notebooks/B_runs/01_boosting_gridsearch.ipynb,GridSearch AdaBoost (48 combinaisons),,34,OK
+notebooks/B_runs/01_boosting_gridsearch.ipynb,GridSearch Gradient Boosting (64 combinaisons),,32,OK
+notebooks/B_runs/02_svm.ipynb,GridSearch SVM linear (5 combinaisons),,6.27,OK
+notebooks/B_runs/02_svm.ipynb,GridSearch SVM poly (32 combinaisons),,160.34,OK
+notebooks/B_runs/02_svm.ipynb,GridSearch SVM rbf (12 combinaisons),,15.43,OK
+notebooks/B_runs/02_svm.ipynb,biais / variance,2026-12-27T19:29:22,24.6,OK
+notebooks/B_runs/03_gradient_boosting.ipynb,notebook complet,2026-12-27T19:29:24,26.5,OK
+notebooks/B_runs/04_final_cv.ipynb,notebook complet,2026-12-27T19:29:54,27.7,OK
+notebooks/B_runs/05_seuil_decision.ipynb,notebook complet,2026-12-27T19:30:32,8.9,OK
+notebooks/C_eval_trees_clustering/03_decision_tree.ipynb,notebook complet,2026-12-27T19:26:24,20.2,OK
+notebooks/C_eval_trees_clustering/04_random_forest_adaboost.ipynb,notebook complet,2026-12-27T19:27:17,54.0,OK
+notebooks/C_eval_trees_clustering/05_clustering.ipynb,notebook complet,2026-12-27T19:26:24,7.0,OK
+notebooks/C_eval_trees_clustering/06_final_comparison.ipynb,notebook complet,2026-12-27T19:30:23,6.5,OK

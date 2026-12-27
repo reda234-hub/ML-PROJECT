@@ -1,0 +1,2 @@
+model,precision,recall,f1,roc_auc
+Logistic regression (balanced),0.5079365079365079,0.7700534759358288,0.61211477151966,0.8396910279263221
