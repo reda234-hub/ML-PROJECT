@@ -83,6 +83,8 @@ Le seuil qui minimise le coût sur les prédictions out-of-fold du train est **0
 
 Le gain est calculé par rapport à l'absence d'action. Le seuil 0,25 atteint aussi l'objectif de rappel d'au moins 0,75 fixé au début du projet.
 
+**Budget limité :** en contactant seulement les 20 % de clients les plus risqués, on touche 52 % des départs du test, soit 2,6 fois mieux qu'au hasard. 91 % de cette liste appartient au segment « fibre récente, contrat mensuel » d'Abdelhadi.
+
 **Limite principale :** le seuil optimal varie de 0,10 à 0,78 selon le prix et l'efficacité de l'offre. L'entreprise devrait mesurer ces deux valeurs avec une campagne pilote avant de fixer le seuil.
 
 Figure : `B05_seuil_cout`.
