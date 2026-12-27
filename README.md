@@ -63,4 +63,4 @@ pip install -r requirements.txt
 5. `B_runs/` : `04_final_cv` (validation croisée de tous les modèles), puis `05_seuil_decision`
 
 ## Lien vers les modèles entraînés
-_Lien Google Drive à ajouter._
+[Dossier Google Drive des modèles (.joblib)](https://drive.google.com/drive/folders/12gRTFnbsLXPTWeyAZkPse-Bd-aJLzF0B) : à placer dans `models/`.
