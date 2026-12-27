@@ -5,9 +5,9 @@ Projet du cours **Machine Learning Techniques**, réalisé en trinôme.
 ## Équipe
 | Membre | Rôle |
 |---|---|
-| Reda Tizliouine (A) | Données, features, ACP/LDA, modèles linéaires, ensemble par vote, GridSearch du Boosting, gestion du dépôt |
-| Moulay Driss El Mehdi Chtioui (B) | SVM, Gradient Boosting, décision métier, exécution des entraînements |
-| El Mezouari Abdelhadi (C) | Évaluation, arbre de décision, Random Forest, AdaBoost, clustering, ciblage des clients |
+| Reda Tizliouine | Données, features, ACP/LDA, modèles linéaires, ensemble par vote, GridSearch du Boosting, gestion du dépôt |
+| Moulay Driss El Mehdi Chtioui | SVM, Gradient Boosting, décision métier, exécution des entraînements |
+| El Mezouari Abdelhadi | Évaluation, arbre de décision, Random Forest, AdaBoost, clustering, ciblage des clients |
 
 ## Dataset
 **Telco Customer Churn** (IBM), disponible sur Kaggle :
@@ -57,9 +57,10 @@ pip install -r requirements.txt
 
 ## Ordre d'exécution
 1. `A_data_linear/` : `01_eda`, `02_cleaning`, `03_features` (crée les fichiers de `data/processed/`), `04_linear_knn_nb`
-2. `B_runs/01_boosting_gridsearch` avec `SAMPLE_FRAC = 1.0` (crée `reports/best_params_boosting.json`)
-3. `A_data_linear/05_voting` (utilise ces réglages)
+2. `B_runs/` : `01_boosting_gridsearch` avec `SAMPLE_FRAC = 1.0` (crée `reports/best_params_boosting.json`), `02_svm`, `03_gradient_boosting`
+3. `A_data_linear/05_voting` (utilise les réglages du boosting)
 4. `C_eval_trees_clustering/` : `03` à `06` (la comparaison finale lit tous les `reports/results_*.csv`)
+5. `B_runs/` : `04_final_cv` (validation croisée de tous les modèles), puis `05_seuil_decision`
 
 ## Lien vers les modèles entraînés
 _Lien Google Drive à ajouter._

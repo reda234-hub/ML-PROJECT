@@ -1,4 +1,4 @@
-# Rapport - Partie A (Reda Tizliouine)
+# Rapport - Reda Tizliouine
 
 ## 1. Compréhension du besoin (business understanding)
 
